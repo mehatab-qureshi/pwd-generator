@@ -13,4 +13,7 @@ function otpGen(num) {
     otp += Math.floor(Math.random() * 10);
     pwdfield.value = otp;
   }
+  // setTimeout(() => {
+  //   pwdfield.value = "";
+  // }, 5000);
 }
